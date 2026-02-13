@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+onnxruntime
+torch
+python-multipart
+python-docx
+PyPDF2
+redis
+optimum[onnxruntime]
